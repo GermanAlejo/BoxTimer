@@ -9,4 +9,6 @@
           android:layout_width="match_parent"
           android:layout_height="wrap_content"
           android:textColor="@color/white"
+          android:backgroundTint="@color/black_stone"
+          android:background="@drawable/round_border_card"
 />

@@ -7,94 +7,101 @@
         android:layout_height="match_parent"
         android:gravity="top"
         android:padding="24dp"
-        android:background="@color/dark_purple">
+        android:background="@color/stygian">
 
     <!-- App title -->
     <include android:id="@+id/app_title_container"
              layout="@layout/app_title"/>
 
-    <!-- col display -->
-    <LinearLayout android:layout_width="match_parent"
-                  android:layout_height="0dp"
-                  android:padding="10sp"
-                  android:orientation="horizontal"
-                  android:layout_weight="2">
-        <!-- Round Number -->
-        <LinearLayout style="@style/RoundContainerStyle">
-            <TextView android:id="@+id/rounds_left_text"
-                      android:layout_width="wrap_content"
-                      android:layout_height="wrap_content"
-                      android:layout_gravity="center"
-                      android:text="@string/rounds"
-                      android:textSize="20sp"
-                      android:fontFamily="monospace"
-                      android:textColor="@color/white"/>
-            <TextView
-                    android:id="@+id/rounds_left"
-                    android:layout_gravity="center_horizontal"
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:text="@string/roundsLeftDefault"
-                    android:textSize="52sp"
-                    android:fontFamily="monospace"
-                    android:textColor="@color/white"/>
-        </LinearLayout>
-    </LinearLayout>
-
-
-    <!-- col display -->
-    <LinearLayout android:layout_width="match_parent"
-                  android:layout_height="0dp"
+    <LinearLayout android:background="@drawable/round_border_card"
+                  android:layout_gravity="center"
+                  android:backgroundTint="@color/black_stone"
                   android:orientation="vertical"
-                  android:layout_gravity="top"
-                  android:layout_weight="10">
-        <!-- Rest timer by default hidden -->
-        <LinearLayout android:id="@+id/rest_time_container"
-                      style="@style/RunningTimerContainerStyle"
-                      android:visibility="gone">
-            <TextView android:id="@+id/rest_timer_left_text"
-                      android:layout_width="wrap_content"
-                      android:layout_height="wrap_content"
-                      android:layout_gravity="center"
-                      android:text="@string/rest_left"
-                      android:textSize="38sp"
-                      android:fontFamily="monospace"
-                      android:textColor="@color/white"/>
-            <TextView
-                    android:id="@+id/rest_timer_left"
-                    android:layout_gravity="center_horizontal"
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:text="@string/timer_default"
-                    android:textSize="92sp"
-                    android:fontFamily="monospace"
-                    android:textColor="@color/white"/>
+                  android:layout_width="wrap_content"
+                  android:layout_height="500dp">
+        <!-- col display -->
+        <LinearLayout android:layout_width="match_parent"
+                      android:layout_height="0dp"
+                      android:padding="10sp"
+                      android:orientation="horizontal"
+                      android:layout_weight="2">
+            <!-- Round Number -->
+            <LinearLayout style="@style/RoundContainerStyle">
+                <TextView android:id="@+id/rounds_left_text"
+                          android:layout_width="wrap_content"
+                          android:layout_height="wrap_content"
+                          android:layout_gravity="center"
+                          android:text="@string/rounds"
+                          android:textSize="20sp"
+                          android:fontFamily="monospace"
+                          android:textColor="@color/white"/>
+                <TextView
+                        android:id="@+id/rounds_left"
+                        android:layout_gravity="center_horizontal"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/roundsLeftDefault"
+                        android:textSize="52sp"
+                        android:fontFamily="monospace"
+                        android:textColor="@color/white"/>
+            </LinearLayout>
         </LinearLayout>
 
-        <!-- Time display -->
-        <LinearLayout android:id="@+id/running_timer_container"
-                      style="@style/RunningTimerContainerStyle">
-            <TextView android:id="@+id/time_left_text"
-                      android:padding="20sp"
-                      android:layout_width="wrap_content"
-                      android:layout_height="wrap_content"
+
+        <!-- col display -->
+        <LinearLayout android:layout_width="match_parent"
+                      android:layout_height="0dp"
+                      android:orientation="vertical"
                       android:layout_gravity="top"
-                      android:maxLines="1"
-                      android:text="@string/time_left"
-                      android:textSize="38sp"
-                      android:fontFamily="monospace"
-                      android:textColor="@color/white"/>
-            <TextView android:id="@+id/time_left"
-                      android:layout_gravity="center_horizontal"
-                      android:layout_width="wrap_content"
-                      android:layout_height="wrap_content"
-                      android:gravity="center"
-                      android:text="@string/timer_default"
-                      android:textSize="92sp"
-                      android:fontFamily="monospace"
-                      android:textColor="@color/white"/>
-        </LinearLayout>
+                      android:layout_weight="10">
+            <!-- Rest timer by default hidden -->
+            <LinearLayout android:id="@+id/rest_time_container"
+                          style="@style/RunningTimerContainerStyle"
+                          android:visibility="gone">
+                <TextView android:id="@+id/rest_timer_left_text"
+                          android:layout_width="wrap_content"
+                          android:layout_height="wrap_content"
+                          android:layout_gravity="center"
+                          android:text="@string/rest_left"
+                          android:textSize="38sp"
+                          android:fontFamily="monospace"
+                          android:textColor="@color/white"/>
+                <TextView
+                        android:id="@+id/rest_timer_left"
+                        android:layout_gravity="center_horizontal"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/timer_default"
+                        android:textSize="92sp"
+                        android:fontFamily="monospace"
+                        android:textColor="@color/white"/>
+            </LinearLayout>
 
+            <!-- Time display -->
+            <LinearLayout android:id="@+id/running_timer_container"
+                          style="@style/RunningTimerContainerStyle">
+                <TextView android:id="@+id/time_left_text"
+                          android:padding="20sp"
+                          android:layout_width="wrap_content"
+                          android:layout_height="wrap_content"
+                          android:layout_gravity="top"
+                          android:maxLines="1"
+                          android:text="@string/time_left"
+                          android:textSize="38sp"
+                          android:fontFamily="monospace"
+                          android:textColor="@color/white"/>
+                <TextView android:id="@+id/time_left"
+                          android:layout_gravity="center_horizontal"
+                          android:layout_width="wrap_content"
+                          android:layout_height="wrap_content"
+                          android:gravity="center"
+                          android:text="@string/timer_default"
+                          android:textSize="92sp"
+                          android:fontFamily="monospace"
+                          android:textColor="@color/white"/>
+            </LinearLayout>
+
+        </LinearLayout>
     </LinearLayout>
 
     <!-- Control buttons -->
@@ -128,7 +135,7 @@
                 android:layout_height="50dp"
                 android:layout_weight="1"
                 android:textColor="@color/white"
-                android:backgroundTint="@color/red"
+                android:backgroundTint="@color/well_read"
                 android:text="@string/reset"/>
     </LinearLayout>
 </LinearLayout>

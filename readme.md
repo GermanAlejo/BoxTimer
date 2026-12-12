@@ -97,9 +97,9 @@ Activity -> ViewModel -> Repository -> DAO -> Room database
 - [x] Basic minutes and seconds configurable timer
 - [x] Timer start, pause and reset work 
 - [x] Bells sounds
-- [ ] UI
+- [x] UI
   - [x] Basic UI for testing
-  - [ ] Proper usable UI
+  - [x] Proper usable UI
 - [x] Run timers in a foreground service so they keep going with the screen off
 - [x] Exact alarms and notifications
 - [x] Stopwatch mode with laps
