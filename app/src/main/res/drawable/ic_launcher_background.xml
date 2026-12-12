@@ -7,6 +7,6 @@
 
     <!-- Soft light background so the red glove and dark purple clock stand out -->
     <path
-            android:fillColor="@color/blue"
+            android:fillColor="@color/cosmos"
             android:pathData="M0,0h108v108h-108z" />
 </vector>
